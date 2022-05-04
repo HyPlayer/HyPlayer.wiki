@@ -12,6 +12,17 @@ CheckNetIsolation LoopbackExempt -a -n="48848aaaaaaccd.hyplayer_fkcggvf9kbkw0"
 6. 重启 HyPlayer
 7. 在 UnblockNeteaseMusic 的控制台将会输出请求同时您的歌曲也将解除灰色
 
+
+下方是部分配置截图, 可能由于设备差异有所不同
+
+![0LX}C@L3H](https://user-images.githubusercontent.com/30862240/166619973-5807b160-1abb-4d69-92af-7644bea995e1.png)
+
+
+![MB06_(7BTI`GH@V7QAB$KOO](https://user-images.githubusercontent.com/30862240/166619931-93af2a45-0399-4002-9b54-9f37576a351d.png)
+
+![YZUJ7S}$L07(BCGD EVF4P6](https://user-images.githubusercontent.com/30862240/166620016-1606441b-767f-49f7-8cfb-49c9a43afad1.png)
+
+
 ## 关于 Clash 代理
 
 如果使用Clash系统代理，为避免代理冲突，步骤2、3可以替换为：
