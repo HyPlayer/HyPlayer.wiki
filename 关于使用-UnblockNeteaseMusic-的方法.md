@@ -8,7 +8,7 @@ HyPlayer 不内置 UnblockNeteaseMusic ，但是你可以通过手动运行并�
 ```powershell
 CheckNetIsolation LoopbackExempt -a -n="48848aaaaaaccd.hyplayer_fkcggvf9kbkw0"
 ```
-5. 打开 HyPlayer, 在 `设置` - `实验室` 中填入任意字符
+5. 打开 HyPlayer, 在 `设置` - `实验室` 中填入你的代理服务器及端口 (例如 `http://127.0.0.1:8080`)
 6. 重启 HyPlayer
 7. 在 UnblockNeteaseMusic 的控制台将会输出请求同时您的歌曲也将解除灰色
 
