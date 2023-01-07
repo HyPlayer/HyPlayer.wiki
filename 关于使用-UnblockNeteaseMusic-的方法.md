@@ -1,16 +1,25 @@
 HyPlayer 不内置 UnblockNeteaseMusic ，但是你可以通过手动运行并让 HyPlayer 的代理达到目的。
 
-1. 请前往 https://github.com/nondanee/UnblockNeteaseMusic 下载程序并运行, 你会看到
+1. 请前往 https://github.com/UnblockNeteaseMusic/server 下载程序并运行, 你会看到
 
-![看到此提示表示成功运行](https://user-images.githubusercontent.com/30862240/158030619-832604da-72f5-449a-b749-03c7e4246053.png)
+![看到此提示表示成功运行](https://user-images.githubusercontent.com/59819050/211143997-cc5761f8-3013-4577-905f-66b538d38d44.png)
 
 2. (以 Windows 11 为例) 进入 `系统设置` - `网络和 Internet` - `代理`
 3. 编辑 `使用设置脚本`, 将其启用并在地址填入 `http://127.0.0.1:8080/proxy.pac` (请将 `8080` 换成你所指定的端口)
 4. 打开 Powershell / CMD, 运行以下代码来解除网络环回 (Loopback)
+
 ```powershell
 CheckNetIsolation LoopbackExempt -a -n="48848aaaaaaccd.hyplayer_fkcggvf9kbkw0"
 ```
-5. 打开 HyPlayer, 在 `设置` - `实验室` - `代理服务器` 中填入你的代理服务器及端口 (例如 `http://127.0.0.1:8080`)
+
+接下来你有两种模式可选择: HTTP模式和HTTPS模式 (推荐HTTPS模式)
+
+5.HTTPS模式.1. 请跟随此[教程](https://github.com/UnblockNeteaseMusic/server/discussions/426) 安装UnblockNeteaseMusic根证书
+5.HTTPS模式.2. 打开 HyPlayer, 在 `设置` - `实验室` - `代理服务器` 中填入你的代理服务器及端口 (例如 `http://127.0.0.1:8080`)
+
+5.HTTP模式.1. 打开 HyPlayer, 在 `设置` - `实验室` - `代理服务器` 中填入你的代理服务器及端口 (例如 `http://127.0.0.1:8080`)
+5.HTTP模式.2. 将 `设置` - `实验室` - `代理服务器` 下方的 `降级HTTPS为HTTP` 启用
+
 6. 重启 HyPlayer
 7. 在 UnblockNeteaseMusic 的控制台将会输出请求同时您的歌曲也将解除灰色
 
