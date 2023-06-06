@@ -15,9 +15,11 @@ CheckNetIsolation LoopbackExempt -a -n="48848aaaaaaccd.hyplayer_fkcggvf9kbkw0"
 5.0 接下来你有两种模式可选择: HTTP模式和HTTPS模式 (推荐HTTPS模式)
 
 5.HTTPS模式.1. 请跟随此[教程](https://github.com/UnblockNeteaseMusic/server/discussions/426) 安装UnblockNeteaseMusic根证书
+
 5.HTTPS模式.2. 打开 HyPlayer, 启用 `设置` - `实验室` - `启用系统代理` 选项
 
 5.HTTP模式.1. 打开 HyPlayer, 启用 `设置` - `实验室` - `启用系统代理` 选项
+
 5.HTTP模式.2. 将 `设置` - `实验室` - `启用系统代理` 下方的 `降级HTTPS为HTTP` 启用
 
 6. 重启 HyPlayer
