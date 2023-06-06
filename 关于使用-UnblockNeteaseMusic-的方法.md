@@ -15,10 +15,10 @@ CheckNetIsolation LoopbackExempt -a -n="48848aaaaaaccd.hyplayer_fkcggvf9kbkw0"
 5.0 接下来你有两种模式可选择: HTTP模式和HTTPS模式 (推荐HTTPS模式)
 
 5.HTTPS模式.1. 请跟随此[教程](https://github.com/UnblockNeteaseMusic/server/discussions/426) 安装UnblockNeteaseMusic根证书
-5.HTTPS模式.2. 打开 HyPlayer, 在 `设置` - `实验室` - `代理服务器` 中填入你的代理服务器及端口 (例如 `http://127.0.0.1:8080`)
+5.HTTPS模式.2. 打开 HyPlayer, 启用 `设置` - `实验室` - `启用系统代理` 选项
 
-5.HTTP模式.1. 打开 HyPlayer, 在 `设置` - `实验室` - `代理服务器` 中填入你的代理服务器及端口 (例如 `http://127.0.0.1:8080`)
-5.HTTP模式.2. 将 `设置` - `实验室` - `代理服务器` 下方的 `降级HTTPS为HTTP` 启用
+5.HTTP模式.1. 打开 HyPlayer, 启用 `设置` - `实验室` - `启用系统代理` 选项
+5.HTTP模式.2. 将 `设置` - `实验室` - `启用系统代理` 下方的 `降级HTTPS为HTTP` 启用
 
 6. 重启 HyPlayer
 7. 在 UnblockNeteaseMusic 的控制台将会输出请求同时您的歌曲也将解除灰色
@@ -31,7 +31,8 @@ CheckNetIsolation LoopbackExempt -a -n="48848aaaaaaccd.hyplayer_fkcggvf9kbkw0"
 
 ![MB06_(7BTI`GH@V7QAB$KOO](https://user-images.githubusercontent.com/30862240/166619931-93af2a45-0399-4002-9b54-9f37576a351d.png)
 
-![YZUJ7S}$L07(BCGD EVF4P6](https://user-images.githubusercontent.com/30862240/166620016-1606441b-767f-49f7-8cfb-49c9a43afad1.png)
+![image](https://github.com/HyPlayer/HyPlayer/assets/59819050/d1a58da7-8668-4557-a8b8-9c5fcbdde38d)
+
 
 
 ## 关于 Clash 代理
