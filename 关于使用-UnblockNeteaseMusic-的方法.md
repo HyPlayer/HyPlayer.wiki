@@ -119,10 +119,8 @@ music.163.com;interface.music.163.com;interface3.music.163.com;apm.music.163.com
 
 之后重启 HyPlayer, 如果你发现 Proxifier 弹窗说发现 `Infinite Loop`
 
-![image-20240211141631867](C:/Users/yushi/AppData/Roaming/Typora/typora-user-images/image-20240211141631867.png)
+![image-20240211141631867](https://s2.loli.net/2024/02/11/1R2v6xEJhKmU8Ig.png)
 
 我们点击 `OK`, 使 `UnblockNeteaseMusic` 不走代理, 之后再次重启 HyPlayer, 即可使用解灰
 
 这样, 只有网易云音乐的流量会走解灰, 其余流量将会走系统原本的流量发送方式
-
-
