@@ -102,7 +102,6 @@ Proxifier 是一个高级的代理转发工具, 他可以使特定流量走特�
 
 * 勾选 `Enable`
 * `Name` 自定义 (`UnblockNeteaseMusic`)
-* `Applications` 输入 `hyplayer.exe`
 * `Target Hosts` 改为
 
 ```
