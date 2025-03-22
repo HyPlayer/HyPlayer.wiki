@@ -16,7 +16,25 @@
 
 ## 如何获取到如下值?
 
-你可以在官方客户端成功登录后进行抓包, 将部分字段给替换掉. 将其转换为 JSON 格式. 最后的效果可能为:
+你可以在官方客户端成功登录后进行抓包
+
+方法一 (推荐):
+
+我们利用 [mitmproxy](https://mitmproxy.org/) 对官方客户端进行代理
+
+可以使用提供的脚本: https://github.com/HyPlayer/HyPlayer/blob/develop/DevelopDoc/api-additional-capture.py
+
+通过运行
+
+```
+mitmproxy -s api-additional-capture.py
+```
+
+开启代理监听 (默认为 127.0.0.1:8080), 之后在官方客户端中填入代理信息, 重启后即可看到 `capture.json`
+
+方法二:
+
+手动抓包, 将部分无关字段给替换掉. 将其转换为 JSON 格式. 最后的效果可能为:
 
 ![image](https://github.com/user-attachments/assets/46ad133b-ff2e-4a54-949d-0624607cf715)
 
