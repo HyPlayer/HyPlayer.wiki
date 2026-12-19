@@ -32,6 +32,8 @@ mitmproxy -s api-additional-capture.py
 
 开启代理监听 (默认为 127.0.0.1:8080), 之后在官方客户端中填入代理信息, 重启后即可看到 `capture.json`
 
+如果出现 requestId 解析问题，在 json 中删去那一项即可。
+
 方法二:
 
 手动抓包, 将部分无关字段给替换掉. 将其转换为 JSON 格式. 最后的效果可能为:
